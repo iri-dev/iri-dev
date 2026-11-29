@@ -48,7 +48,7 @@
 
 <p>
   <a href="https://github.com/iri-dev/WardenOne"><img src="https://img.shields.io/badge/WardenOne-9B6BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WardenOne"></a>
-  <a href="#-hydra-heart"><img src="https://img.shields.io/badge/Hydra%20Heart-BB86FC?style=for-the-badge" alt="Hydra Heart"></a>
+  <a href="#-hydraheart"><img src="https://img.shields.io/badge/HydraHeart-BB86FC?style=for-the-badge" alt="HydraHeart"></a>
   <a href="https://iri-dev.github.io/"><img src="https://img.shields.io/badge/Website-8A5CF6?style=for-the-badge&logo=github&logoColor=white" alt="My website"></a>
   <a href="#-send-me-a-message"><img src="https://img.shields.io/badge/Contact-8A5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact"></a>
 </p>
@@ -82,7 +82,7 @@ I’m not a company or a large development team — just one person who enjoys c
 
 Technology is a huge part of everyday life, and I believe it should make people feel safer, healthier, and more in control, not overwhelmed or taken advantage of.
 
-That idea is what inspires many of the projects I build, from privacy-focused tools like **WardenOne** to wellbeing projects such as **Hydra Heart**.
+That idea is what inspires many of the projects I build, from privacy-focused tools like **WardenOne** to wellbeing projects such as **HydraHeart**.
 
 I care a lot about thoughtful design, honest communication, and building things that genuinely provide value. If you ever have feedback, ideas, questions, or simply want to say hello, you're always welcome to reach out.
 
@@ -269,7 +269,7 @@ then I've achieved what I set out to do.
     <img src="https://img.shields.io/badge/iri%20theme-Live-FF59CB?style=for-the-badge">
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Hydra%20Heart-Coming%20Soon-BB86FC?style=for-the-badge">
+  <img src="https://img.shields.io/badge/HydraHeart-Coming%20Soon-BB86FC?style=for-the-badge">
 </p>
 
 <br>
@@ -280,7 +280,7 @@ then I've achieved what I set out to do.
 
 <p>
   Building <strong>WardenOne</strong><br>
-  Designing <strong>Hydra Heart</strong><br>
+  Designing <strong>HydraHeart</strong><br>
   Looking after <strong>iri theme</strong><br>
   Learning more <strong>C#</strong><br>
   Drinking slightly too much caffeine ☕
@@ -297,7 +297,7 @@ then I've achieved what I set out to do.
 
 </tr>
 <tr><td align="center"><sub><em>the one doing the building 💜</em></sub></td></tr>
-<tr><td><sub>🌸 <strong>Projects</strong> — WardenOne · iri theme · Hydra Heart</sub></td></tr>
+<tr><td><sub>🌸 <strong>Projects</strong> — WardenOne · iri theme · HydraHeart</sub></td></tr>
 <tr><td><sub>🧪 <strong>Status</strong> — two live, one in progress</sub></td></tr>
 <tr><td><sub>💜 <strong>For</strong> — people, not metrics</sub></td></tr>
 <tr><td><sub>✨ <strong>Cost</strong> — free, and staying free</sub></td></tr>
@@ -350,24 +350,24 @@ I don't want your data, and the simplest way to prove that is to never collect a
 
 <td colspan="2" width="37%" align="center" valign="top">
 
-<h3>💧 Hydra Heart</h3>
+<h3>💧 HydraHeart</h3>
 
 <p>
 <em>Still being built — coming soon. 💜</em>
 </p>
 
 <p>
-Hydra Heart began from a simple belief:
+HydraHeart began from a simple belief:
 <strong>taking care of yourself should be easier.</strong>
 </p>
 
 <p>
-Focused on hydration, wellbeing, and healthy habits, Hydra Heart encourages people through gentle reminders instead of guilt or pressure.
+Focused on hydration, wellbeing, and healthy habits, HydraHeart encourages people through gentle reminders instead of guilt or pressure.
 </p>
 
 <p>
 A lot of people forget to drink enough water, even though it is one of the simplest ways to take better care of yourself.
-Hydra Heart is built to make that habit feel easier, softer, and more consistent.
+HydraHeart is built to make that habit feel easier, softer, and more consistent.
 </p>
 
 <p>
@@ -381,14 +381,14 @@ I would rather build something you are glad to see than something that pressures
 </p>
 
 <p>
-I believe healthy habits should be accessible to everyone. Looking after yourself should not require a subscription, which is why Hydra Heart is built to stay
+I believe healthy habits should be accessible to everyone. Looking after yourself should not require a subscription, which is why HydraHeart is built to stay
 <strong>simple, helpful, and free.</strong>
 </p>
 
 <br>
 
-<a href="#-hydra-heart">
-  <img src="https://img.shields.io/badge/Hydra%20Heart-Coming%20Soon-9B6BFF?style=for-the-badge">
+<a href="#-hydraheart">
+  <img src="https://img.shields.io/badge/HydraHeart-Coming%20Soon-9B6BFF?style=for-the-badge">
 </a>
 
 </td>
@@ -416,13 +416,13 @@ So I made my own, and I've coded in it every day since.
 </p>
 
 <p>
-From the menus and tabs to the cursor and the terminal, every colour was chosen for one reason:
+From the menus and tabs to the cursor and the terminal, every color was chosen for one reason:
 <strong>making the editor feel calm, clear, and like home.</strong>
 </p>
 
 <p>
 In practice that means deep violet everywhere, soft pink wherever you interact, pastel code
-colours that are easy to read for hours, and a scrollbar that lights up pink when you use it.
+colors that are easy to read for hours, and a scrollbar that lights up pink when you use it.
 </p>
 
 <p>
@@ -512,7 +512,7 @@ creating things meaningful.
 
 <td width="65%" valign="top">
 
-<h3>💜 Favourite Colour</h3>
+<h3>💜 Favorite Color</h3>
 
 <p>
 Purple. I genuinely think purple can make almost anything look better.
@@ -888,7 +888,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 </p>
 
 <p>
-  Some of my favourite improvements,
+  Some of my favorite improvements,
   conversations,
   and ideas have started because somebody decided to send a message.
 </p>
