@@ -245,13 +245,14 @@ then I've achieved what I set out to do.
 </p>
 
 <p>
-  One is finished and out in the world, the other is still taking shape. Both come from
+  Two are finished and out in the world, and one is still taking shape. They all come from
   the same place: software should look after the person using it.
 </p>
 
 <p>
-  One protects people from things they never asked for. The other reminds them to look
-  after themselves. Different problems, same instinct.
+  One protects people from things they never asked for. One reminds them to look
+  after themselves. And one makes the place I spend most of my day feel like home.
+  Different problems, same instinct.
 </p>
 
 <p>
@@ -262,6 +263,10 @@ then I've achieved what I set out to do.
 <p>
   <a href="https://github.com/iri-dev/WardenOne">
     <img src="https://img.shields.io/badge/WardenOne-Live-9B6BFF?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
+  &nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=iri-dev.iri-theme">
+    <img src="https://img.shields.io/badge/iri%20theme-Live-FF59CB?style=for-the-badge">
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Hydra%20Heart-Coming%20Soon-BB86FC?style=for-the-badge">
@@ -276,6 +281,7 @@ then I've achieved what I set out to do.
 <p>
   Building <strong>WardenOne</strong><br>
   Designing <strong>Hydra Heart</strong><br>
+  Looking after <strong>iri theme</strong><br>
   Learning more <strong>C#</strong><br>
   Drinking slightly too much caffeine ☕
 </p>
@@ -291,8 +297,8 @@ then I've achieved what I set out to do.
 
 </tr>
 <tr><td align="center"><sub><em>the one doing the building 💜</em></sub></td></tr>
-<tr><td><sub>🌸 <strong>Projects</strong> — WardenOne · Hydra Heart</sub></td></tr>
-<tr><td><sub>🧪 <strong>Status</strong> — one live, one in progress</sub></td></tr>
+<tr><td><sub>🌸 <strong>Projects</strong> — WardenOne · iri theme · Hydra Heart</sub></td></tr>
+<tr><td><sub>🧪 <strong>Status</strong> — two live, one in progress</sub></td></tr>
 <tr><td><sub>💜 <strong>For</strong> — people, not metrics</sub></td></tr>
 <tr><td><sub>✨ <strong>Cost</strong> — free, and staying free</sub></td></tr>
 <tr>
@@ -323,7 +329,7 @@ From tracker blocking and redirect protection to download safety and privacy-foc
 <p>
 In practice that means ad and tracker blocking, anti-fingerprinting, phishing and scam
 detection, protection for your passwords and card details, download scanning, and IP-leak
-protection. Over 80 of them, and every single one can be switched off if you disagree with it.
+protection. Over 110 of them, and every single one can be switched off if you disagree with it.
 </p>
 
 <p>
@@ -384,6 +390,72 @@ I believe healthy habits should be accessible to everyone. Looking after yoursel
 <a href="#-hydra-heart">
   <img src="https://img.shields.io/badge/Hydra%20Heart-Coming%20Soon-9B6BFF?style=for-the-badge">
 </a>
+
+</td>
+
+</tr>
+<tr></tr>
+<tr>
+
+<td colspan="2" width="37%" align="center" valign="top">
+
+<h3>🌸 iri theme</h3>
+
+<p>
+iri theme began from a simple belief:
+<strong>the place you spend most of your day should feel like yours.</strong>
+</p>
+
+<p>
+Built around comfort, calm, and a lot of purple, iri theme is my attempt to make long coding sessions feel softer without losing any clarity.
+</p>
+
+<p>
+Most of my day happens inside VS Code, and the default look never felt like mine.
+So I made my own, and I've coded in it every day since.
+</p>
+
+<p>
+From the menus and tabs to the cursor and the terminal, every colour was chosen for one reason:
+<strong>making the editor feel calm, clear, and like home.</strong>
+</p>
+
+<p>
+In practice that means deep violet everywhere, soft pink wherever you interact, pastel code
+colours that are easy to read for hours, and a scrollbar that lights up pink when you use it.
+</p>
+
+<p>
+It's free, open source, and on both the VS Code Marketplace and Open VSX.
+Now anyone can make their editor feel a little softer too.
+</p>
+
+<br>
+
+<a href="https://marketplace.visualstudio.com/items?itemName=iri-dev.iri-theme">
+  <img src="https://img.shields.io/badge/iri%20theme-FF59CB?style=for-the-badge">
+</a>
+<a href="https://open-vsx.org/extension/iri-dev/iri-theme">
+  <img src="https://img.shields.io/badge/Open%20VSX-B18AFF?style=for-the-badge">
+</a>
+
+</td>
+
+<td colspan="2" width="37%" align="center" valign="middle">
+
+<h3>✨ What's Next</h3>
+
+<p>
+<em>Nothing here yet. 💜</em>
+</p>
+
+<p>
+This space is saved for my next project, whenever the right idea comes along.
+</p>
+
+<p>
+Like everything I make, it'll be free and made with care.
+</p>
 
 </td>
 
