@@ -786,7 +786,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 <br>
 
 <p align="center">
-  💜 Some projects have been fuelled by questionable amounts of caffeine.
+  💜 Some projects have been fueled by questionable amounts of caffeine.
 </p>
 
 <br>
@@ -994,7 +994,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 
 <p align="center">
   Every person who uses something I've built, leaves feedback, sends a message, or
-  supports my work means more to me than you might realise. 💜
+  supports my work means more to me than you might realize. 💜
 </p>
 
 <br>
