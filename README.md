@@ -20,7 +20,7 @@
 </p>
 
 <p>
-  <em>And welcome to my little corner of GitHub.</em>
+  <em>And welcome, I'm happy you're here.</em>
 </p>
 
 <h6></h6>
@@ -33,7 +33,7 @@
 
 <p>
   Whether it's privacy tools, wellbeing apps, or future projects still taking shape,
-  I love building things that genuinely help people.
+  I love building things that help people.
 </p>
 
 <br>
@@ -78,15 +78,15 @@
 
 ## 💜 A Little About Me
 
-I’m not a company or a large development team — just one person who enjoys creating software that helps people.
+I’m not a company or a large development team, just one person who enjoys creating software that helps people.
 
 Technology is a huge part of everyday life, and I believe it should make people feel safer, healthier, and more in control, not overwhelmed or taken advantage of.
 
 That idea is what inspires many of the projects I build, from privacy-focused tools like **WardenOne** to wellbeing projects such as **HydraHeart**.
 
-I care a lot about thoughtful design, honest communication, and building things that genuinely provide value. If you ever have feedback, ideas, questions, or simply want to say hello, you're always welcome to reach out.
+I care a lot about thoughtful design, honest communication, and building things that provide value. If you ever have feedback, ideas, questions, or simply want to say hello, you're always welcome to reach out.
 
-After all, behind every project is a real person — and this little corner of GitHub is mine. 💜
+After all, behind every project is a real person, and here that's me. 💜
 
 <br>
 
@@ -180,7 +180,7 @@ Software should help users, not use them.
 <h3>💜 What I want to build</h3>
 
 <p>
-I want my software to be easy enough for almost anyone to understand, but still genuinely effective.
+I want my software to be easy enough for almost anyone to understand, but still really effective.
 If something claims to protect people, it should actually protect them.
 All the trust in the world is useless if the software doesn't do its job.
 </p>
@@ -353,11 +353,11 @@ I don't want your data, and the simplest way to prove that is to never collect a
 <h3>💧 HydraHeart</h3>
 
 <p>
-<em>Still being built — coming soon. 💜</em>
+<em>Still being built, coming soon. 💜</em>
 </p>
 
 <p>
-HydraHeart began from a simple belief:
+I'm making HydraHeart because
 <strong>taking care of yourself should be easier.</strong>
 </p>
 
@@ -402,7 +402,7 @@ I believe healthy habits should be accessible to everyone. Looking after yoursel
 <h3>🌸 iri theme</h3>
 
 <p>
-iri theme began from a simple belief:
+I made iri theme because
 <strong>the place you spend most of your day should feel like yours.</strong>
 </p>
 
@@ -515,7 +515,7 @@ creating things meaningful.
 <h3>💜 Favorite Color</h3>
 
 <p>
-Purple. I genuinely think purple can make almost anything look better.
+Purple. I think purple can make almost anything look better.
 </p>
 
 <h3>💜 Games & Stories</h3>
@@ -557,7 +557,7 @@ Skincare, haircare, and small routines that make life feel softer and more put t
 <h3>💜 Something I Want To Learn</h3>
 
 <p>
-I'd love to learn another language one day — and for once, I don't mean a programming language.
+I'd love to learn another language one day, and for once, I don't mean a programming language.
 </p>
 
 </td>
@@ -678,7 +678,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 </p>
 
 <p>
-  <strong>C++</strong> is powerful, interesting, and sometimes extremely annoying — but I respect it.
+  <strong>C++</strong> is powerful, interesting, and sometimes extremely annoying, but I respect it.
 </p>
 
 <br>
@@ -724,7 +724,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 <p>
   <strong>
     The languages will change. The tools will change.
-    The goal stays the same: build things that genuinely help people.
+    The goal stays the same: build things that help people.
   </strong>
 </p>
 
@@ -884,7 +884,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
   broke on your computer,
   inspired an idea,
   or simply made you curious,
-  I'd genuinely love to hear from you.
+  I'd love to hear from you.
 </p>
 
 <p>
@@ -936,11 +936,11 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 
 <p>
   I check both personally,
-  and I'd genuinely love to hear from you.
+  and I'd love to hear from you.
 </p>
 
 <p>
-  Choose whichever feels most comfortable and natural to you —
+  Choose whichever feels most comfortable and natural to you,
   both are perfectly welcome.
 </p>
 
@@ -981,7 +981,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 <h2 align="center">💜 Thank You For Visiting</h2>
 
 <p align="center">
-  <em>thank you for spending a little time in my corner of GitHub</em>
+  <em>thank you for spending a little time here</em>
 </p>
 
 <br>
@@ -989,7 +989,7 @@ I'd love to learn another language one day — and for once, I don't mean a prog
 <p align="center">
   If you've made it all the way down here, thank you.<br>
   Whether you came for a project, found something useful, or simply stopped by out of
-  curiosity, I'm genuinely glad you were here.
+  curiosity, I'm glad you were here.
 </p>
 
 <p align="center">
